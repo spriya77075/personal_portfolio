@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522199710521-72d69614c702') center/cover no-repeat;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+        }
+        .about-img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .project-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">My Portfolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div>
+        <h1>Hello, I'm Priya Sharma</h1>
+        <p class="lead">Web Developer | Designer | Programmer</p>
+        <a href="#projects" class="btn btn-primary btn-lg mt-3">View My Work</a>
+    </div>
+</section>
+
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-5">
+                <img src="c:\Users\Priya\OneDrive\Pictures\Screenshots\priya.jpg" class="about-img" />
+            </div>
+            <div class="col-md-7">
+                <h2>About Me</h2>
+                <p>
+                    I am a passionate web developer skilled in HTML, CSS, JavaScript and Bootstrap.
+                    I love creating responsive and interactive websites.
+                </p>
+                <p>
+                    My goal is to become a full-stack developer and build modern web applications.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">My Projects</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card project-card p-2">
+                    <img src="c:\Users\Priya\OneDrive\Pictures\Screenshots\Screenshot 2025-11-21 021501.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Portfolio Website</h5>
+                        <p>This is a personal portfolio website built using HTML, CSS, and Bootstrap.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card p-2">
+                    <img src="c:\Users\Priya\OneDrive\Pictures\Screenshots\Screenshot 2025-11-21 021652.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Login Page</h5>
+                        <p>A responsive login page designed using HTML, CSS, and JavaScript validation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card p-2">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3" />
+                    <div class="card-body">
+                        <h5 class="card-title">E‑commerce UI</h5>
+                        <p>A simple and elegant UI design for an e‑commerce website.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Me</h2>
+        <form class="mx-auto" style="max-width: 600px;">
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<section id="testimonials" class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="mb-4">What People Say</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <p>"Amazing developer! Work delivered on time with excellent quality."</p>
+                    <h6>- Riya Kapoor</h6>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <p>"Creative, dedicated and very professional. Highly recommended!"</p>
+                    <h6>- Arjun Mehta</h6>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <p>"Her designs are modern and clean. Loved the work!"</p>
+                    <h6>- Sneha Verma</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-4 bg-dark text-white text-center">
+    <h4>Follow Me</h4>
+    <div class="d-flex justify-content-center gap-4 fs-3 mt-3">
+        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-github"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+</section>
+
+
+    <section id="skills" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-4">My Skills</h2>
+            <div class="row text-center">
+                <div class="col-md-3"><h5>HTML</h5><p>★★★★★</p></div>
+                <div class="col-md-3"><h5>CSS</h5><p>★★★★☆</p></div>
+                <div class="col-md-3"><h5>JavaScript</h5><p>★★★★☆</p></div>
+                <div class="col-md-3"><h5>Bootstrap</h5><p>★★★★★</p></div>
+            </div>
+        </div>
+    </section>
+<section id="services" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Services</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <h5>Web Design</h5>
+                    <p>I design beautiful and responsive website layouts.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <h5>Web Development</h5>
+                    <p>I build fully functional and interactive websites.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 shadow-sm">
+                    <h5>UI/UX Design</h5>
+                    <p>I create clean and modern user interface designs.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer><script>
+    document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Your message has been sent!');
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    const toggle = document.createElement('button');
+    toggle.innerText = 'Dark Mode';
+    toggle.style.position = 'fixed';
+    toggle.style.bottom = '20px';
+    toggle.style.right = '20px';
+    toggle.style.padding = '10px 20px';
+    toggle.style.border = 'none';
+    toggle.style.background = '#000';
+    toggle.style.color = '#fff';
+    toggle.style.borderRadius = '5px';
+    toggle.style.cursor = 'pointer';
+    document.body.appendChild(toggle);
+
+    toggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        if(document.body.classList.contains('dark-mode')){
+            toggle.innerText = 'Light Mode';
+            document.body.style.background = '#111';
+            document.body.style.color = 'white';
+        } else {
+            toggle.innerText = 'Dark Mode';
+            document.body.style.background = 'white';
+            document.body.style.color = 'black';
+        }
+    });
+</script>
+<footer>
+        <p>© 2025 Priya Sharma | All Rights Reserved</p>
+
+</body>
+</html>
